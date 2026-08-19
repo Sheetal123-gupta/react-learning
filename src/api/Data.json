@@ -1,0 +1,28 @@
+[
+  {
+  "first_name":"sheetal",
+  "last_name":"gupta",
+  "roll_no":12,
+  "add":{
+    "room_no":874,
+    "town":"gaurai_pada",
+    "city":"vasai",
+    "dist":"palghar"
+  },
+  "phone_number":7420837532,
+  "project_pic":"/images/image.png"
+},
+{
+  "first_name":"shashi",
+  "last_name":"gupta",
+  "roll_no":21,
+  "add":{
+    "room_no":420,
+    "town":"santosh bhavan",
+    "city":"virar",
+    "dist":"Thane"
+  },
+  "phone_number":7021208963,
+  "project_pic":"/images/pan.jpg"
+}
+]
